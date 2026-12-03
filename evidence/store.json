@@ -12,11 +12,6 @@
  },
  "claims": [],
  "maintainers": [],
- "imports": [
-  {
-   "repo": "LeanTrustBuilders/mathlib-probability-evidence"
-  }
- ],
  "bridges": [
   {
    "repo": "LeanMachineLearning/bridges",

@@ -25,14 +25,11 @@ An agent can also submit from a terminal with
 - [LeanMachineLearning's site](https://leanmachinelearning.org/LML/exposition/), built by LML's CI
   with [referee-site](https://github.com/LeanTrustBuilders/referee-site), shows them on each
   declaration as of its latest build.
-- This store imports the
-  [Mathlib probability store](https://github.com/LeanTrustBuilders/mathlib-probability-evidence),
-  so the site also shows reviews of the Mathlib declarations LML rests on, marked with that store.
 
 ## How it is set up
 
 - `evidence/store.json`: the store's name (LeanMachineLearning), the library, where its datasets
-  are (the releases `dataset-<commit12>` of LML, which its CI publishes), and the stores it imports.
+  are (the releases `dataset-<commit12>` of LML, which its CI publishes).
 - `.github/workflows/evidence-intake.yml` and `evidence-check.yml`: intake, and the check of every
   change to the store, by [evidence-store](https://github.com/LeanTrustBuilders/evidence-store)
   v0.7.2.
