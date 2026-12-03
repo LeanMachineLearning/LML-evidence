@@ -33,6 +33,6 @@ An agent can also submit from a terminal with
 - `.github/workflows/evidence-intake.yml` and `evidence-check.yml`: intake, and the check of every
   change to the store, by [evidence-store](https://github.com/LeanTrustBuilders/evidence-store)
   v0.7.2.
-- The first records were made in
-  [LeanTrustBuilders/site-pilot](https://github.com/LeanTrustBuilders/site-pilot), where this store
-  began: their links point to the issues there.
+- The first records were made in LeanTrustBuilders/site-pilot, where this store began. That
+  repository is deleted, so their links to its issues no longer resolve; the records themselves are
+  here.
