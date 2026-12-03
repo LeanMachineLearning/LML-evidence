@@ -10,7 +10,31 @@
   "tag": "dataset-{commit12}",
   "asset": "dataset.tar.gz"
  },
- "claims": [],
+ "claims": [
+  "Learning.IT.isAlgEnvSeq_trajMeasure",
+  "Learning.isAlgEnvSeq_unique",
+  "Bandits.UCB.regret_le_of_gt_two",
+  "Bandits.ETC.regret_le",
+  "Bandits.TS.integral_regret_le",
+  "ProbabilityTheory.exists_isNumeraire",
+  "ProbabilityTheory.eventually_exp_neg_mul_le_add_measureReal",
+  "ProbabilityTheory.ofReal_binEntropy_sub_binEntropy_bayesBinaryRisk_le_jensenShannon",
+  "ProbabilityTheory.ofReal_log_div_two_mul_div_renyiDiv_le_binaryPriorSampleComplexity",
+  "ProbabilityTheory.klDiv_trim_stoppingTime",
+  "ProbabilityTheory.apply_one_add_etvDist_div_two_add_apply_one_sub_le_fDiv",
+  "ProbabilityTheory.klDiv_smul_add_smul_le",
+  "ProbabilityTheory.fDiv_comp_right_le",
+  "ProbabilityTheory.fDiv_eq_lintegral_statInfo_prior",
+  "ProbabilityTheory.fDiv_bernoulliMeasure_bayesRisk_le",
+  "ProbabilityTheory.bayesBinaryRisk_one_one_eq_add_sub_etvDist_div_two",
+  "ProbabilityTheory.renyiDiv_comp_right_le",
+  "ProbabilityTheory.renyiDiv_infinitePi",
+  "ProbabilityTheory.mul_renyiDiv_eq_iInf_klDiv",
+  "ProbabilityTheory.tvDist_div_two_le_sqrt_sqHellinger_mul",
+  "ProbabilityTheory.ofReal_klBerReal_bayesRisk_le_mutualInfo",
+  "ProbabilityTheory.isArgminEstimator_zeroOneLoss_of_posterior",
+  "MeasureTheory.komlos_ennreal"
+ ],
  "maintainers": [],
  "imports": [
   {
