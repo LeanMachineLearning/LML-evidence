@@ -12,6 +12,11 @@
  },
  "claims": [],
  "maintainers": [],
+ "imports": [
+  {
+   "repo": "LeanTrustBuilders/mathlib-evidence"
+  }
+ ],
  "bridges": [
   {
    "repo": "LeanMachineLearning/bridges",
